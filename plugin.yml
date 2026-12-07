@@ -1,0 +1,29 @@
+name: PowerClasses
+version: 1.0.0
+main: me.powerclasses.PowerClasses
+api-version: "26.3"
+commands:
+  ultimate:
+    description: Activate your ultimate ability
+  withdrawclass:
+    description: Turn your exclusive class back into an item
+  mauler:
+    description: Put Breach II or Density II on your held mace
+    usage: /mauler <breach|density>
+  power:
+    description: View your class and abilities (OPs can also set power)
+    usage: "/power  OR  /power set <0-4> <player>"
+  withdraw:
+    description: Turn power into Power Orbs
+    usage: /withdraw <amount>
+  setclass:
+    description: Set a player's class
+    usage: /setclass <class> <player>
+    permission: powerclasses.admin
+  classgive:
+    description: Give a plugin item
+    usage: /classgive <reroll|orb|atherial|void> <player>
+    permission: powerclasses.admin
+permissions:
+  powerclasses.admin:
+    default: op

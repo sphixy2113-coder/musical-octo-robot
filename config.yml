@@ -1,0 +1,24 @@
+# All times are in seconds.
+combat-tag: 15
+mace-cooldown: 40
+mauler-mace-cooldown: 5
+assassin:
+  combo-window: 3          # max gap between combo hits
+  crit-duration: 3
+  double-damage-cooldown: 30
+  exchange-reset: 15       # quiet time before a new "exchange" starts
+juggernaut:
+  reflect-cooldown: 15
+sharpshooter:
+  beam-duration: 5
+  beam-cooldown: 20
+  beam-arrow-damage: 0.5   # base value, multiplied by arrow speed (about 2 per hit)
+mauler:
+  max-stun: 0              # 0 = no limit
+atherial:
+  lightning-cooldown: 45
+  lightning-damage: 4.0    # per strike, before armour (4 strikes)
+void:
+  escape-cooldown: 60
+  swap-cooldown: 30
+  swap-range: 30

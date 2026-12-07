@@ -1,0 +1,9 @@
+-Xmaxerrs
+2000
+-proc:none
+-d
+/tmp/claude-0/-home-claude/dff0124a-f6f3-5566-9508-f3884e3373d9/scratchpad/out
+src/main/java/me/powerclasses/Abilities.java
+src/main/java/me/powerclasses/PlayerClass.java
+src/main/java/me/powerclasses/PowerClasses.java
+src/main/java/me/powerclasses/Rules.java
